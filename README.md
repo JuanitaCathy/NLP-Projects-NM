@@ -1,4 +1,4 @@
-# Natural Language Processing Projects - Naan Mudhalvan 🧠 
+# Natural Language Processing Projects
 
 This repository contains selected **NLP-based projects** developed under the **Naan Mudhalvan** initiative, showcasing the application of **Artificial Intelligence** and **Natural Language Processing** to solve real-world problems.
 ![360_F_589388610_Yiv2GLBAfVElYOxQTmLnASN7KQTn5Dl3](https://github.com/user-attachments/assets/0e40688e-bd3b-45a8-95f9-03e22a2fc011)
